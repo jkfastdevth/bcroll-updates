@@ -1,7 +1,7 @@
-# BCRoll Beta 0.15.0
+# BCRoll Beta 0.15.1
 
 ตัวติดตั้ง Windows และช่องอัปเดตออนไลน์ของ BCRoll โดย JKFASTDEV  
-[ดาวน์โหลดตัวติดตั้ง Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.15.0.exe)
+[ดาวน์โหลดตัวติดตั้ง Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.15.1.exe)
 
 รุ่นทดสอบ: อ่านต้นทางอย่างเดียว ตรวจสุขภาพข้อมูลและยอดปิด 7 หมวด สร้างเฉพาะฐานทดสอบที่รองรับ ยังไม่เปิดถ่ายโอนยอดบัญชีจริงเข้า BC Account หรือ SMA
 
@@ -21,3 +21,6 @@
 
 
 0.15.0: ถอด schema ต้นแบบในขั้นตรวจฐานต้นทาง ใช้สร้างโครงสร้างฐานปลายทาง test จากต้นแบบเมื่อผ่าน compatibility และตรวจ fingerprint + lookup/version; ยังไม่รับรอง native company initialization หรือยกยอดลูกค้าจริง
+
+
+0.15.1: สีผลตรวจ 3 ระดับ เขียวผ่าน ส้มไม่จำเป็นต้องแก้ไข แดงต้องแก้ไข; รองรับชื่อ program marker BC5ACC ทั้งตัวพิมพ์ใหญ่และเล็กโดยรักษาค่าเดิม
