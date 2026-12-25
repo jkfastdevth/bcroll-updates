@@ -1,7 +1,7 @@
-# BCRoll Beta 0.15.9
+# BCRoll Beta 0.16.0
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.15.9.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.16.0.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -48,3 +48,6 @@
 
 
 0.15.9: Direct continuation from correction draft review; check or create a new empty test schema independently from unresolved accounting findings when the source template is bound. Unresolved findings and native initialization still block actual balance transfer.
+
+
+0.16.0: Initialize verified empty local BC 341 test databases with selected company, chart, GL reference masters and 12 new periods. Re-read source, verify target identity and exact transactional readback, block duplicates. No user permissions, licensing, native admission, opening balances or customer production deployment.
