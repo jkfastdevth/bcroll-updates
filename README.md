@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.10
+# BCRoll Beta 0.17.11
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.10.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.11.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -110,3 +110,5 @@
 0.17.9: Separate actual cutoff and fiscal year end; period 0 spans the old full fiscal year and normal periods begin after fiscal year end. Early cutoff skips future cached balances, retains raw date filtering, binds both dates in foundation plan/history and keeps native transfer locked.
 
 0.17.10: Keep the requested cutoff and fiscal end; automatically find the last journal document date on or before cutoff and read the cumulative raw GL when cached period amounts are unavailable. No future data substitution or treating missing data as zero; native transfer remains locked.
+
+0.17.11: Automatically calculate draft amounts at early cutoff and display seven category results in Step 2. Distinguish unconfirmed journal rows from no data, explain other-debt and serial blockers, and test repeated early-cutoff flow. Native opening transfer remains locked.
