@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.19
+# BCRoll Beta 0.17.20
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.19.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.20.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -128,3 +128,5 @@
 0.17.18: Step 4 independently retrieves the AR master plan even when AR was not selected in Step 2. Exact master and period checks remain enforced; missing and mismatched rows are distinguished. Steps 3 and 4 display live stage and elapsed-time progress. No change to opening SQL or source databases. Native BC Account reports and settlement still require acceptance.
 
 0.17.19: Source preview then master and supported system settings (allowlisted business configuration and application flags), opening by category, accounting review, then final native verification. Additional unmapped settings and reference conflicts are reported without copying. AR-only SQL experiment remains supported; native AP, inventory and GL opening are not enabled. Final completion is locked. No source writes.
+
+0.17.20: Preserves legacy test-preview navigation while full master-first runs keep external opening deferred to final verification. Same exact supported system settings and independent AR SQL gates as 0.17.19.
