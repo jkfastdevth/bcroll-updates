@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.17
+# BCRoll Beta 0.17.18
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.17.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.18.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -124,3 +124,5 @@
 0.17.16: Review broken master references by record, select an existing lookup code or explicitly leave optional default warehouse/shelf blank, then validate and replay the approved draft against fresh source data. Source database is unchanged; no opening balance write.
 
 0.17.17: Step 4 separates opening categories after master initialization. Owner-approved experimental AR-only opening for proven local BC341 destinations: strict simple home-currency opening/credit-docs with matching native customer and debt-cache totals, exact source replay, atomic SQL and reopen checks. No GL, AP, inventory or source writes; BC Account native reports and settlement still require acceptance.
+
+0.17.18: Step 4 independently retrieves the AR master plan even when AR was not selected in Step 2. Exact master and period checks remain enforced; missing and mismatched rows are distinguished. Steps 3 and 4 display live stage and elapsed-time progress. No change to opening SQL or source databases. Native BC Account reports and settlement still require acceptance.
