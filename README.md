@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.20
+# BCRoll Beta 0.17.21
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.20.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.21.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -130,3 +130,5 @@
 0.17.19: Source preview then master and supported system settings (allowlisted business configuration and application flags), opening by category, accounting review, then final native verification. Additional unmapped settings and reference conflicts are reported without copying. AR-only SQL experiment remains supported; native AP, inventory and GL opening are not enabled. Final completion is locked. No source writes.
 
 0.17.20: Preserves legacy test-preview navigation while full master-first runs keep external opening deferred to final verification. Same exact supported system settings and independent AR SQL gates as 0.17.19.
+
+0.17.21: Opening workspace has six independently selectable category checks, source calculation drafts, destination table counts, detail views and progress. Only AR guarded experimental opening writes remain enabled; AP, inventory, bank, tax and assets are read-only. Accounting completion remains locked.
