@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.26
+# BCRoll Beta 0.17.27
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.26.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.27.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -142,3 +142,5 @@
 0.17.25: Owner-approved partial AP opening for independently reconciled whole vendor groups with exact prior native document, master, period and control evidence. Deferred vendors and unsupported categories are kept in an identity/cutoff-bound local backlog for later review; reopen and append only missing eligible groups, no overwrite or duplicate. Separate AR behavior preserved. No source writes, no stock/GL native opening, and no certification of full migration.
 
 0.17.26: Guided next-action banner in destination setup and opening categories. One primary opening action independent of the detail tab, automatic return to overview after an approved transfer, deferred backlog preserved. Verification and confirmation gates unchanged; no new native opening adapters.
+
+0.17.27: Numbered primary actions throughout the five-step rollover wizard. Optional tools collapsed by default; destination check, initialize, and continue are shown only when actionable. Opening controls are conditional, preserving backlog and confirmation gates. No new native opening adapters or source writes.
