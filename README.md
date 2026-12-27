@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.29
+# BCRoll Beta 0.17.30
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.29.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.30.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -148,3 +148,5 @@
 0.17.28: Distinguish source net payable debt from amounts deferred for rollover. Clickable read-only explanations show verified opening document amounts, deductions, missing invoice references, and next action from the overview, category and backlog. Transfer logic and source protections unchanged.
 
 0.17.29: Replace the global Back button with clickable, context-aware breadcrumbs. Jump to an earlier open page or step; active operations remain protected and unverified future steps cannot be bypassed. Opening calculations and data protections unchanged.
+
+0.17.30: Add Start New Rollover on the finish page after step 4.3. Return directly to a fresh source selection through guarded navigation; preserve saved history, block restarting during active data operations or unsaved backlog, and keep data protections unchanged.
