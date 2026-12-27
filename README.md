@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.22
+# BCRoll Beta 0.17.23
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.22.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.23.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -134,3 +134,5 @@
 0.17.21: Opening workspace has six independently selectable category checks, source calculation drafts, destination table counts, detail views and progress. Only AR guarded experimental opening writes remain enabled; AP, inventory, bank, tax and assets are read-only. Accounting completion remains locked.
 
 0.17.22: Check all six opening categories, review individual blockers and raw excluded documents/serial records, direct navigation to source findings, Master or GL, explicit approval for draft-only recomputation/optional reference suggestions and session-scope deferral. Existing guarded AR-only write remains; no source edits or unverified category writes.
+
+0.17.23: Five-step guided flow: choose source, review draft balances, destination master/settings, opening categories (GL last), then inspect destination. Step 5 shows all seven category statuses and offers explicit owner-approved partial test-base opening only after fresh master or AR proof and exact managed destination identity. No early automatic external opening, no new opening adapters, no source writes or certification of full migration.
