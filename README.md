@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.32
+# BCRoll Beta 0.17.33
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.32.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.33.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -154,3 +154,5 @@
 0.17.31: Choose any real source accounting period and a cutoff within that period. Fiscal closing date is selected independently. Calculate validated unpaid receivables as of the chosen day by excluding later invoices after full current control reconciliation; allow later zero-balance cash-only payable documents without using them as historical debt. Ambiguous period-number-only balances and unsupported historical payable scenarios remain deferred. Existing mixed-cutoff targets are read-only for further rollover until reconciled.
 
 0.17.32: Stock cutoff draft now reconciles item, warehouse, shelf, cost, lot and CtrlNo/serial evidence, with exact-date reverse of supported movements and per-item deferred reasons. Shows actual destination stock totals. An explicitly reviewed correction proposal can be saved with source and destination binding as a test draft. Native BC Account stock import remains locked until native opening-document and inventory-report acceptance; no source changes. Separate synthetic stock writer tests are not production import approval.
+
+0.17.33: Prefer BC Account native stock balances when its calculation queue is clear and no later movements are observed; reconcile exact period-end warehouse and location values separately. Mark the source of each draft balance and hold conflicts per item. Historical fallback remains a draft, never replaces disputed native values; no source writes or native stock import enabled.
