@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.36
+# BCRoll Beta 0.17.37
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.36.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.37.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -162,3 +162,5 @@
 0.17.35: Opt-in automatic 9Router analysis at Step 2 only for unresolved categories after source review. One bounded call per rollover session, local-only anonymous category and stock issue metadata, no raw rows or money amounts, no automatic database changes. Advice is non-blocking and stale results are not used. Saved encrypted 9Router key required.
 
 0.17.36: AI Fixer review at Step 2. Review verified stock correction drafts individually with before/after, accept or reject; approved drafts are saved locally after fresh evidence checks and bound to the selected destination during Step 4. No source edits, no native stock import, no invented values. Unsupported items remain held. One bounded structured 9Router call over anonymous candidate IDs; unexpected model fields and stale source are rejected.
+
+0.17.37: Local BCAccount v341 Knowledge Map. Parse the user-selected installed SQL script without executing SQL; review eight module flow sketches, schema keys, indexes and inferred links in the application. The map is generated locally, not bundled with the installer. Stock AI Fixer uses bounded structural relationship metadata matched to source schema; no raw SQL, customer rows, actual amounts, or database edits. Inferred links are not declared foreign keys or native workflow proof.
