@@ -1,7 +1,7 @@
-# BCRoll Beta 0.17.38
+# BCRoll Beta 0.17.39
 
 เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows เนเธฅเธฐเธเนเธญเธเธญเธฑเธเน€เธ”เธ•เธญเธญเธเนเธฅเธเนเธเธญเธ BCRoll เนเธ”เธข JKFASTDEV  
-[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.38.exe)
+[เธ”เธฒเธงเธเนเนเธซเธฅเธ”เธ•เธฑเธงเธ•เธดเธ”เธ•เธฑเนเธ Windows](https://raw.githubusercontent.com/jkfastdevth/bcroll-updates/main/BCRoll-Setup-0.17.39.exe)
 
 เธฃเธธเนเธเธ—เธ”เธชเธญเธ: เธญเนเธฒเธเธ•เนเธเธ—เธฒเธเธญเธขเนเธฒเธเน€เธ”เธตเธขเธง เธ•เธฃเธงเธเธชเธธเธเธ เธฒเธเธเนเธญเธกเธนเธฅเนเธฅเธฐเธขเธญเธ”เธเธดเธ” 7 เธซเธกเธงเธ” เธชเธฃเนเธฒเธเน€เธเธเธฒเธฐเธเธฒเธเธ—เธ”เธชเธญเธเธ—เธตเนเธฃเธญเธเธฃเธฑเธ เธขเธฑเธเนเธกเนเน€เธเธดเธ”เธ–เนเธฒเธขเนเธญเธเธขเธญเธ”เธเธฑเธเธเธตเธเธฃเธดเธเน€เธเนเธฒ BC Account เธซเธฃเธทเธญ SMA
 
@@ -166,3 +166,5 @@
 0.17.37: Local BCAccount v341 Knowledge Map. Parse the user-selected installed SQL script without executing SQL; review eight module flow sketches, schema keys, indexes and inferred links in the application. The map is generated locally, not bundled with the installer. Stock AI Fixer uses bounded structural relationship metadata matched to source schema; no raw SQL, customer rows, actual amounts, or database edits. Inferred links are not declared foreign keys or native workflow proof.
 
 0.17.38: Knowledge Map-backed Master AI Fixer prepares per-record optional default corrections; accept or reject individually, no source database writes or guessed lookup codes. Step 2 reuses verified BC341 receivable opening evidence instead of generic status heuristics when native proof passes, and displays AR documents and AP eligible/deferred rows. Existing destination authorization remains mandatory; other categories remain draft or held without native proof. Fix selected-category routing for AP/AR. Only bounded schema metadata and opaque IDs reach the configured AI provider.
+
+0.17.39: Simplified guided BCAccount workflow: source, all categories, explicit AI review, results, destination, eligible opening balances, finish/home. Batch SQL metadata and read-only source/target queries; keep duplicate-read/hash evidence and pre-write source and target checks. Reuse verified in-session previews and Master plans; require one explicit approval for eligible AR/AP scope, never write unsupported categories. Preserve held records and test-only restrictions. Advanced workflow remains available.
